@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://iltonferreira.github.io/amanda-machado-psicologa/sitemap.xml
